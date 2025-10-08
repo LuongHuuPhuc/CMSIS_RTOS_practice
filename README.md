@@ -50,7 +50,7 @@ xTaskCreate("task_name", task, 128, NULL, 1, &taskHandle);
 Trong **CMSIS-V1**, việc tạo task dùng struct `osThreadDef()` và con trỏ kiểu C:
 ```c
 osThreadDef(task_name, task, osPriorityNormal, 1, 0);
-osThreadId taskHandle = osThreadCreate(osThread(task), NULL);
+osThreadId taskHandle = osThreadCreate(osThread(task_name), NULL);
 osKernelStart(); // Bat dau chạy task
 ```
 

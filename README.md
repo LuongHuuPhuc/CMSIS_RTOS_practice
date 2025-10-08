@@ -26,6 +26,7 @@
 
 ## Lý do có sự chuẩn hóa này ##
 - Trước khi có **CMSIS-RTOS**, mỗi RTOS đều có API riêng:
+
 |RTOS| Ví dụ hàm tạo task|
 |----|-------------------|
 |FreeRTOS|`xTaskCreate()`|
@@ -33,7 +34,9 @@
 |µC/OS-II|`OSTaskCreate()`|
 |ThreadX| `tx_thread_create()`|
 |Zephyr|`k_thread_create()`|
+
 - Điều này dẫn đến vấn đề: Khi bạn muốn chuyển sang RTOS khác -> Toàn bộ code ứng dụng phải viết lại, vì API khác nhau hoàn toàn
+  
 👉**GIẢI PHÁP**: ARM phải tạo ra CMSIS để thống nhất các API lại thành 1 chuẩn cho mọi vi điều khiển Cortex-M
 
 ### Cấu trúc khác biệt ###

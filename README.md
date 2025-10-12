@@ -82,6 +82,8 @@ osThreadId_t taskHandle = osThreadNew(task, NULL, &task_attr);
 |Queue gửi |`xQueueSend()`| `osMessagePut()`| `osMessageQueuePut()`|
 |Queue nhận| `xQueueReceive()`|`osMessageGet()`|`osMessageQueueGet()`|
 |Mutex tạo|`xSemaphoreCreateMutex()`|`osMutexCreate()`| `osMutexNew()`|
+|Mutex lấy |`xSemaphoreTake()`|`osMutexWait()`|`osMutexAcquire()`|
+|Mutex trả |`xSemaphoreGive() `|`osMutexRelease()`| `osMutexRelease()`|
 |Timer tạo| `xTimerCreate()`|`osTimerCreate()`| `osTimerNew()`|
 |Start Timer | `xTimerStart()`| `osTimerStart()`| `osTimerStart()`|
 |Lấy tên task| `pcTaskGetTaskName()`|như FreeRTOS |`osThreadGetName()`|
